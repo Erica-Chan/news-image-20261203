@@ -1,0 +1,263 @@
+{
+ "also_on": [
+  {
+   "region": "Europe",
+   "text": "UK and EU cap youth mobility at 100,000 visas, picked by lottery"
+  },
+  {
+   "region": "North America",
+   "text": "US weighs a new Arctic strategy to push allies to spend more"
+  },
+  {
+   "region": "Europe",
+   "text": "Trump: Turkey agreed to drop Russian S-400s for F-35 jets"
+  },
+  {
+   "region": "Middle East",
+   "text": "Two MSF staff killed in Israeli strike on a Gaza clinic"
+  },
+  {
+   "region": "Middle East",
+   "text": "Israeli settlers set fire to churches in the occupied West Bank"
+  },
+  {
+   "region": "Middle East",
+   "text": "Lebanon detains ex-Syrian general wanted over the 2013 Ghouta attack"
+  },
+  {
+   "region": "Africa",
+   "text": "UN ends support for migrants the US deported to Cameroon"
+  },
+  {
+   "region": "Africa",
+   "text": "41 elephants die in Botswana after a water pump fails"
+  },
+  {
+   "region": "South America",
+   "text": "Paraguay's ex-first lady charged over a bank collapse"
+  },
+  {
+   "region": "South America",
+   "text": "Chile frees French athletes held after posing at a geoglyph"
+  },
+  {
+   "region": "Asia-Pacific",
+   "text": "Relatives of slain Filipinos watch the Duterte trial in The Hague"
+  },
+  {
+   "region": "North America",
+   "text": "USDA rule projected to cut 6.3 million from food aid by 2029"
+  },
+  {
+   "region": "North America",
+   "text": "Brookings: US net migration turns negative in 2026"
+  },
+  {
+   "region": "North America",
+   "text": "ICE sent over half of detained Minnesota immigrants out of state"
+  },
+  {
+   "region": "North America",
+   "text": "Two children and a police officer killed by a man in New Jersey"
+  },
+  {
+   "region": "North America",
+   "text": "Southern California storm leaves one person missing"
+  },
+  {
+   "region": "North America",
+   "text": "Judge halts the firing-squad execution of Nidal Hasan"
+  },
+  {
+   "region": "North America",
+   "text": "Trump condemns stripping John Wayne's name from a California airport"
+  },
+  {
+   "region": "North America",
+   "text": "Nvidia chief testifies to Congress; Trump floats a pardon for him"
+  },
+  {
+   "region": "Middle East",
+   "text": "Treasury: 100 days of US pressure leave Iran showing desperation"
+  }
+ ],
+ "date": "2026-12-03",
+ "day": "Thursday 3 December 2026",
+ "edition": "THE WORLD IN ONE PAGE",
+ "leads": [
+  {
+   "headline": "Kim meets Xi on first state visit to China",
+   "kicker": "BEIJING",
+   "n": 1,
+   "pin": "Beijing",
+   "region": "East Asia",
+   "scene": "train",
+   "standfirst": "The two pledge closer economic and cultural ties after Kim's arrival by armoured train."
+  },
+  {
+   "headline": "Strikes on Kyiv kill at least 8 and hit two embassies",
+   "kicker": "KYIV",
+   "n": 2,
+   "pin": "Kyiv",
+   "region": "Europe",
+   "scene": "city",
+   "standfirst": "Russian drones damage the UK ambassador's residence and the German embassy; toll put at 8 to 9."
+  },
+  {
+   "headline": "UN: Israel committed war crimes in Lebanon",
+   "kicker": "GENEVA",
+   "n": 3,
+   "pin": "Beirut",
+   "region": "Middle East",
+   "scene": "scales",
+   "standfirst": "A UN report finds reasonable grounds of war crimes in the Lebanon war; Israel rejects it."
+  }
+ ],
+ "map_pins": [
+  {
+   "label": "Beijing",
+   "n": 1,
+   "x": 0.815,
+   "y": 0.28
+  },
+  {
+   "label": "Kyiv",
+   "n": 2,
+   "x": 0.53,
+   "y": 0.18
+  },
+  {
+   "label": "Beirut",
+   "n": 3,
+   "x": 0.59,
+   "y": 0.45
+  }
+ ],
+ "mid": [
+  {
+   "headline": "Iran used Starlink to hit US forces",
+   "kicker": "WASHINGTON",
+   "region": "Middle East",
+   "scene": "satellite",
+   "text": "The Washington Post reports Tehran routed drone and missile strikes through SpaceX satellites."
+  },
+  {
+   "headline": "China tested a space weapon, US says",
+   "kicker": "THE PENTAGON",
+   "region": "East Asia",
+   "scene": "orbit",
+   "text": "US officials say Beijing tested a weapon in low Earth orbit in late October."
+  },
+  {
+   "headline": "Trump calls Eisenkot to talk Iran",
+   "kicker": "WASHINGTON",
+   "region": "Middle East",
+   "scene": "phone",
+   "text": "First reported call with Israel's opposition leader, who is trying to form a government."
+  },
+  {
+   "headline": "Rubio warns Ukraine war could spread",
+   "kicker": "BRUSSELS",
+   "region": "Europe",
+   "scene": "map",
+   "text": "Rubio tells NATO the war risks spilling over; Estonia shuts its Russian border."
+  },
+  {
+   "headline": "Bus station strike kills at least 6",
+   "kicker": "KHARKIV",
+   "region": "Europe",
+   "scene": "bus",
+   "text": "Local authorities report the toll after a Russian strike on the eastern Ukrainian city."
+  },
+  {
+   "headline": "EU boards suspected shadow-fleet ship",
+   "kicker": "ARABIAN SEA",
+   "region": "Europe",
+   "scene": "ship",
+   "text": "A European naval force boards a vessel suspected of carrying Russian oil in breach of sanctions."
+  },
+  {
+   "headline": "Bus crash kills at least 24",
+   "kicker": "MYANMAR",
+   "region": "Southeast Asia",
+   "scene": "road",
+   "text": "Students and staff among the dead in a crash in Myanmar, officials say."
+  },
+  {
+   "headline": "122 bodies found in funeral probe",
+   "kicker": "CAPE TOWN",
+   "region": "Africa",
+   "scene": "magnifier",
+   "text": "South African police investigate a funeral parlour after the grim discovery."
+  },
+  {
+   "headline": "Ford recalls 704,152 vehicles",
+   "kicker": "DETROIT",
+   "region": "North America",
+   "scene": "car",
+   "text": "Carbon-monoxide leak risk; letters to owners start on 11 December."
+  },
+  {
+   "headline": "Congo Ebola deaths pass 6,000",
+   "kicker": "KINSHASA",
+   "region": "Africa",
+   "scene": "vial",
+   "text": "At least 6,025 dead of 12,254 cases; testing of a new vaccine candidate begins."
+  }
+ ],
+ "numbers_strip": [
+  {
+   "figure": "100,000",
+   "label": "youth-mobility visas: the new UK-EU cap"
+  },
+  {
+   "figure": "6,025",
+   "label": "Ebola deaths in Congo's outbreak"
+  },
+  {
+   "figure": "704,152",
+   "label": "Ford vehicles recalled in the US"
+  },
+  {
+   "figure": "122",
+   "label": "bodies found in a Cape Town funeral probe"
+  }
+ ],
+ "regions": [
+  "East Asia",
+  "Europe",
+  "Middle East",
+  "Africa",
+  "Southeast Asia",
+  "North America",
+  "South America",
+  "Asia-Pacific"
+ ],
+ "sources_note": "Reuters, AP, BBC, The Guardian, Al Jazeera, Washington Post, Deutsche Welle, NPR, STAT, CBS News. Every story happened on, or was first widely reported on, 3 December 2026. Where sources disagreed on a figure the conservative number is printed and the range noted.",
+ "timeline_utc": [
+  {
+   "text": "Kim meets Xi in Beijing",
+   "time": "~01:00"
+  },
+  {
+   "text": "Russian strikes hit Kyiv",
+   "time": "~04:00"
+  },
+  {
+   "text": "UN report on Lebanon published",
+   "time": "~07:00"
+  },
+  {
+   "text": "EU boards shadow-fleet ship",
+   "time": "~11:00"
+  },
+  {
+   "text": "Nvidia chief testifies in Congress",
+   "time": "~14:00"
+  },
+  {
+   "text": "Trump calls Eisenkot on Iran",
+   "time": "~18:00"
+  }
+ ]
+}
